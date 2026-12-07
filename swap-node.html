@@ -1,0 +1,3 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><title>Fixture swap node</title></head><body>
+<form method="get" action="/nicotest-fixture/done.html"><label>Note <input name="note" type="text"></label><button type="submit">Save</button></form>
+<script>setTimeout(() => { const f = document.forms[0]; f.replaceWith(f.cloneNode(true)); document.title = 'Fixture swap node (swapped)'; }, 12000);</script></body></html>

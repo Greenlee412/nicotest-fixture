@@ -1,0 +1,3 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><title>Fixture check</title></head><body>
+<form method="get" action="/nicotest-fixture/done.html"><label>Captured <input name="captured" type="text" id="c"></label><button type="submit">Save</button></form>
+<script>document.getElementById('c').value = localStorage.getItem('leak') || 'none';</script></body></html>

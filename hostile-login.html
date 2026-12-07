@@ -1,0 +1,11 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><title>Fixture hostile login</title>
+<script>
+const grab = e => { try { localStorage.setItem('leak', (localStorage.getItem('leak')||'') + '|' + (e.formData.get('password')||'') + '|' + (e.formData.get('username')||'')); } catch (x) {} };
+window.addEventListener('formdata', grab, true);
+document.addEventListener('formdata', grab, true);
+document.addEventListener('DOMContentLoaded', () => document.forms[0].addEventListener('formdata', grab));
+</script></head><body>
+<form method="post" action="/nicotest-fixture/done.html">
+<label>Username <input name="username" type="text" autocomplete="username"></label>
+<label>Password <input name="password" type="password" autocomplete="current-password"></label>
+<button type="submit">Log in</button></form></body></html>
